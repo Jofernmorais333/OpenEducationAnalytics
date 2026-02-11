@@ -24,3 +24,4 @@ fairlearn>=0.7.0
 raiutils>=0.2.0
 raiwidgets>=0.22.0
 responsibleai>=0.22.0
+cryptography>=46.0.5 # not directly required, pinned by Snyk to avoid a vulnerability
